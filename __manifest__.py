@@ -1,7 +1,7 @@
 {
     'name': 'ParguelaPlus Reparaciones',
     'summary': 'Registro de los equipos que entran al taller',
-    'author': 'Tu nombre y apellidos',
+    'author': 'adrian sande domínguez',
     'category': 'Services',
     'version': '19.0.1.0.0',
     'license': 'LGPL-3',
