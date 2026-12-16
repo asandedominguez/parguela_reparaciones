@@ -56,7 +56,7 @@ Actualización de aplicaciones
 
 ![actualizar_aplicaciones](capturas/actualizar.png)
 
-Modulo actualizado:
+Modulo con nombre y apellido:
 
 ![modulo_creado/actualizado.png](capturas/modulo.png)
 
@@ -65,6 +65,8 @@ Modulo actualizado:
 ![compose_actualizado.png](capturas/compose.png)
 
 ### EJERCICIO 2. MODELO. captura de la tabla con sus columnas en pgAdmin y de la ficha del modelo en Ajustes → Técnico → Estructura de la base de datos → Modelos, donde se vean los campos. Commit Hito 2
+
+
 
 ![actualizacion_modulo](capturas/actualizacion.png)
 
