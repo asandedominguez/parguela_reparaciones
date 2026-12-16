@@ -1,37 +1,66 @@
 # Tarea 15 · Mi primer módulo - Adrián Sande Domínguez
 
-## NOTA - No leí en su momento el mensaje que tenían que tener los commits, por eso hoy una serie de ellos con otro nombre. No comprendí bien si los commits tenían que ir sobre todo el proyecto o los elementos que haya modificado/añadido, a partir del ejercicio 2 me decante por hacerlos únicamente en los elementos que se hayan manejado, mientras que los otros se quedan los hitos anteriores (al readme no le añado ningún hito).
-
+## NOTA - No leí en su momento el mensaje que tenían que tener los commits, por eso hay una serie de ellos con otro nombre. No comprendí bien si los commits tenían que ir sobre todo el proyecto o solo sobre los elementos modificados/añadidos. A partir del ejercicio 2 me decanté por hacerlos únicamente en los elementos que se manejarono, mientras que los otros se quedan los hitos anteriores (al readme no le añadí ningún hito).
 
 ### EJERCICIO 1. ENTORNO Y ESQUELETO. captura del compose con el bind mount y de la salida de cat /etc/odoo/odoo.conf dentro del contenedor; del ls -l con los ficheros a tu nombre; y del módulo instalado en Aplicaciones con su ventana de información. Haz commit con el mensaje Hito 1
 
+Nombre del contenedor:
+
 ![nombre_contenedor](capturas/docker-ps.png)
+
+**salida de cat /etc/odoo/odoo.conf dentro del contenedor**
 
 ![comprobación_lectura](capturas/docker-exec.png)
 
+Compración de que el servicio ve la carpeta montada:
+
 ![comprobacion_addons](capturas/carpeta_montada.png)
+
+Creación de la base de datos:
 
 ![creacion_BD](capturas/base-de-datos.png)
 
+Base de datos creada:
+
 ![BD_creada](capturas/creacion.png)
+
+Modo desarollador activado (se ve en el escarabajo):
 
 ![Modo_desarrollador](capturas/desarrollador.png)
 
+Ejecución de Scaffold: 
+
 ![generación_scaffold_terminal](capturas/scaffold.png)
+
+Estructura de extra-addons:
 
 ![ectructura_extra-addons](capturas/estrcutura.png)
 
+Permisos de lectura y escritura para Odoo:
+
 ![Permiso-lectura/escritura](capturas/permisos.png)
+
+Permisos para que la carpeta sea del usuario del sistema:
 
 ![carpeta_usuario](capturas/carpeta.png)
 
+**ls -l con los ficheros a tu nombre:**
+
 ![comprobacion_permisos](capturas/comprobacion.png)
+
+**Modulo instalado:**
 
 ![modulo_activado](capturas/activado.png)
 
+Actualización de aplicaciones
+
 ![actualizar_aplicaciones](capturas/actualizar.png)
 
+Modulo actualizado:
+
 ![modulo_creado/actualizado.png](capturas/modulo.png)
+
+**Compose con el bind mount:**
 
 ![compose_actualizado.png](capturas/compose.png)
 
