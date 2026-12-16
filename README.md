@@ -45,15 +45,22 @@
 
 ![modelo_parguela.reparaciones](capturas/parguela.reparaciones.png)
 
-![modelos_parguela.plus.png](capturas/modelos.png)
+![modelos_parguela.plus](capturas/modelos.png)
 
 ### EJERCICIO 3. PANTALLAS. captura del menú Taller en el menú de aplicaciones; de la lista con las tres reparaciones; del formulario de REP-001; y del aviso al guardar sin cliente. Commit Hito 3.
 
+![menu_talleres](capturas/talleres.png)
+
+![campos_obligatorios_taleres-nuevo](capturas/campos_obligatorios.png)
+
+![mensaje de error](capturas/alerta.)
+
+![creacion_completada_tablas_talleres](capturas/creacion_tablas.png)
 
 
 ### EJERCICIO 4. BÚSQUEDA Y CICLO. captura de la lista filtrada por Pendientes, de la lista agrupada por Estado, de pgAdmin sin la tabla después de desinstalar y del módulo instalado otra vez. Commit Hito 4
 
-
+![busqueda.png](capturas/busqueda.png)
 
 ### TABLA DE INCIDENCIAS
 
