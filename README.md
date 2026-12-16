@@ -12,7 +12,7 @@ Nombre del contenedor:
 
 ![comprobación_lectura](capturas/docker-exec.png)
 
-Compración de que el servicio ve la carpeta montada:
+Comprobación de que el servicio ve la carpeta montada:
 
 ![comprobacion_addons](capturas/carpeta_montada.png)
 
@@ -44,19 +44,19 @@ Permisos para que la carpeta sea del usuario del sistema:
 
 ![carpeta_usuario](capturas/carpeta.png)
 
-**ls -l con los ficheros a tu nombre:**
+**ls -l con los ficheros a nombre del usuario:**
 
 ![comprobacion_permisos](capturas/comprobacion.png)
 
-**Modulo instalado:**
+**Módulo instalado:**
 
 ![modulo_activado](capturas/activado.png)
 
-Actualización de aplicaciones
+Actualización de aplicaciones:
 
 ![actualizar_aplicaciones](capturas/actualizar.png)
 
-Modulo con nombre y apellido:
+Módulo con nombre y apellido y en el apartado del autor:
 
 ![modulo_creado/actualizado.png](capturas/modulo.png)
 
@@ -82,7 +82,7 @@ Log sin errores:
 
 ![modelo_parguela.reparaciones](capturas/parguela.reparaciones.png)
 
-**Columnas correspondientes en Odoo**
+**Columnas correspondientes en Odoo:**
 
 ![modelos_parguela.plus](capturas/modelos.png)
 
