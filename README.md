@@ -37,7 +37,15 @@
 
 ### EJERCICIO 2. MODELO. captura de la tabla con sus columnas en pgAdmin y de la ficha del modelo en Ajustes → Técnico → Estructura de la base de datos → Modelos, donde se vean los campos. Commit Hito 2
 
+![actualizacion_modulo](capturas/actualizacion.png)
 
+![log_sin_errores](capturas/log.png)
+
+![columnas_PgAdmin](capturas/pgadmin.png)
+
+![modelo_parguela.reparaciones](capturas/parguela.reparaciones.png)
+
+![modelos_parguela.plus.png](capturas/modelos.png)
 
 ### EJERCICIO 3. PANTALLAS. captura del menú Taller en el menú de aplicaciones; de la lista con las tres reparaciones; del formulario de REP-001; y del aviso al guardar sin cliente. Commit Hito 3.
 
