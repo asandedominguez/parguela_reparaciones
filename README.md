@@ -28,7 +28,7 @@ Modo desarollador activado (se ve en el escarabajo):
 
 ![Modo_desarrollador](capturas/desarrollador.png)
 
-Ejecución de Scaffold: 
+Ejecución de Scaffold:
 
 ![generación_scaffold_terminal](capturas/scaffold.png)
 
@@ -66,13 +66,19 @@ Modulo con nombre y apellido:
 
 ### EJERCICIO 2. MODELO. captura de la tabla con sus columnas en pgAdmin y de la ficha del modelo en Ajustes → Técnico → Estructura de la base de datos → Modelos, donde se vean los campos. Commit Hito 2
 
-
+Actualización del módulo:
 
 ![actualizacion_modulo](capturas/actualizacion.png)
 
+Log sin errores:
+
 ![log_sin_errores](capturas/log.png)
 
+**Tabla con columnas correspondientes en PgAdmin:**
+
 ![columnas_PgAdmin](capturas/pgadmin.png)
+
+**Modelo de parguela.reparaciones:**
 
 ![modelo_parguela.reparaciones](capturas/parguela.reparaciones.png)
 
