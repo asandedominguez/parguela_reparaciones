@@ -161,6 +161,6 @@ Creación de formulario de nuevo:
 
 ### DECLARACIÓN DE USO DE IA
 
-He utilizado la IA "Gemini" para ayudarme en la realización de los procedimientos requeridos en esta práctica. Me he apoyado en ella principalmente para entender lo que se añadía en los ficheros. Mas allá de eso siguiendo cada punto paso por paso no tuve muchos errores. En los errores mencionados en la tabla de incidencias le pedí a la IA que me diera ejemplos básicos de estos ficheros para asegurarme de que la sintaxis estaba bien escrita. Además de esto la utilicé para comprobar la ortografía y expresión.
+He utilizado la IA "Gemini" para ayudarme en la realización de los procedimientos requeridos en esta práctica. Me he apoyado en ella principalmente para entender lo que se añadía en los ficheros. Mas allá de eso siguiendo cada punto paso por paso no tuve muchos errores. En los mencionados en la tabla de incidencias le pedí a la IA que me diera ejemplos básicos de estos ficheros para asegurarme de que la sintaxis estaba bien escrita. Además de esto la utilicé para comprobar la ortografía y expresión. 
 
 
