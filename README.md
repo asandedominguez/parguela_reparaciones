@@ -128,7 +128,6 @@ Filtrado por número de serie:
 
 ![desinstalar_modulo](capturas/desinstalar.png)
 
-
 ![mensaje_desinstalado](capturas/advertencia.png)
 
 Módulo desinstalado:
@@ -153,11 +152,15 @@ Creación de formulario de nuevo:
 
 ### TABLA DE INCIDENCIAS
 
-|     |     |     |
-| --- | --- | --- |
+| Error                                                                         | Causa                                                                                                               | Solución                                                                 |
+|-------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------|
+| Sintaxis en el fichero CSV                                                    | Al copiar y pegar directamente tuve un salto de línea que hacía que fallara la lectura del fichero                  | Eliminé este elemento sobrante para que la estructura fuera correcta     |
+| Sintaxis en el fichero __manifest__.py                                        | Al copiar y pegar directamente no tuve las sangrías de texto necesarias haciendo que fallara la lectura del fichero | Añadí manualmente las necesarias                                         |
+| No aparece el módulo                                                          | Al entrar en Odoo y buscarlo no se habían aplicado los cambios                                                      | Reinicié el contenedor y ya se vio                                       |
+| La tabla en pgAdmin solo mostraba 5 columnas | pgAdmin no actualiza su lista de columnas automáticamente cuando Odoo modificó la base de datos                     | Clic derecho sobre la tabla -> Refresh para que se aplicaran los cambios |
 
 ### DECLARACIÓN DE USO DE IA
 
-He utilizado la IA "Gemini" para ayudarme en la realización de los procedimientos requeridos en esta práctica. Me he apoyado en ella principalmente para entender lo que se añadía en los ficheros. En los siguiente puntos mencionó acciones más concretas:
+He utilizado la IA "Gemini" para ayudarme en la realización de los procedimientos requeridos en esta práctica. Me he apoyado en ella principalmente para entender lo que se añadía en los ficheros. Mas allá de eso siguiendo cada punto paso por paso no tuve muchos errores. En los errores mencionados en la tabla de incidencias le pedí a la IA que me diera ejemplos básicos de estos ficheros para asegurarme de que la sintaxis estaba bien escrita. Además de esto la utilicé para comprobar la ortografía y expresión.
 
-1 -> Correcciones ortográficas y de expresión
+
