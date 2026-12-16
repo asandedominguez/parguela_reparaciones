@@ -27,9 +27,13 @@
 
 ![comprobacion_permisos](capturas/comprobacion.png)
 
+![modulo_activado](capturas/activado.png)
+
 ![actualizar_aplicaciones](capturas/actualizar.png)
 
 ![modulo_creado/actualizado.png](capturas/modulo.png)
+
+![compose_actualizado.png](capturas/compose.png)
 
 ### EJERCICIO 2. MODELO. captura de la tabla con sus columnas en pgAdmin y de la ficha del modelo en Ajustes → Técnico → Estructura de la base de datos → Modelos, donde se vean los campos. Commit Hito 2
 
