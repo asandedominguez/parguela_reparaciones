@@ -118,6 +118,8 @@ Campos obligatorios:
 
 ![filtro/agrupacion](capturas/parametros.png)
 
+![parametros2.png](capturas/parametros2.png)
+
 ![desinstalar_modulo](capturas/desinstalar.png)
 
 ![mensaje_desinstalado](capturas/advertencia.png)
