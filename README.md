@@ -60,7 +60,23 @@
 
 ### EJERCICIO 4. BÚSQUEDA Y CICLO. captura de la lista filtrada por Pendientes, de la lista agrupada por Estado, de pgAdmin sin la tabla después de desinstalar y del módulo instalado otra vez. Commit Hito 4
 
-![busqueda.png](capturas/busqueda.png)
+![busqueda_filtro_talleres](capturas/busqueda.png)
+
+![filtro/agrupacion](capturas/parametros.png)
+
+![desinstalar_modulo](capturas/desinstalar.png)
+
+![mensaje_desinstalado](capturas/advertencia.png)
+
+![confirmacion_desinstalación](capturas/confirmacion.png)
+
+![desaparición_tabla](capturas/eliminado.png)
+
+![menu_desaparecido](capturas/menu.png)
+
+![elementos_borrados](capturas/limpieza.png)
+
+![creación_de_nuevo](capturas/creacion1.png)
 
 ### TABLA DE INCIDENCIAS
 
