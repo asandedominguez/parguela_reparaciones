@@ -82,18 +82,31 @@ Log sin errores:
 
 ![modelo_parguela.reparaciones](capturas/parguela.reparaciones.png)
 
+**Columnas correspondientes en Odoo**
+
 ![modelos_parguela.plus](capturas/modelos.png)
 
 ### EJERCICIO 3. PANTALLAS. captura del menú Taller en el menú de aplicaciones; de la lista con las tres reparaciones; del formulario de REP-001; y del aviso al guardar sin cliente. Commit Hito 3.
 
+**Menú de taller:**
+
 ![menu_talleres](capturas/talleres.png)
+
+Campos obligatorios:
 
 ![campos_obligatorios_taleres-nuevo](capturas/campos_obligatorios.png)
 
+**Aviso si no se insertan:**
+
 ![mensaje de error](capturas/alerta.)
+
+**3 reparaciones:**
 
 ![creacion_completada_tablas_talleres](capturas/creacion_tablas.png)
 
+**Forumulario REP-001:**
+
+![formulario_rellenado](capturas/formulario.png)
 
 ### EJERCICIO 4. BÚSQUEDA Y CICLO. captura de la lista filtrada por Pendientes, de la lista agrupada por Estado, de pgAdmin sin la tabla después de desinstalar y del módulo instalado otra vez. Commit Hito 4
 
