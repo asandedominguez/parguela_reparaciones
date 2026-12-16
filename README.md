@@ -80,6 +80,11 @@
 
 ### TABLA DE INCIDENCIAS
 
-
+|     |     |     |
+| --- | --- | --- |
 
 ### DECLARACIÓN DE USO DE IA
+
+He utilizado la IA "Gemini" para ayudarme en la realización de los procedimientos requeridos en esta práctica. Me he apoyado en ella principalmente para entender lo que se añadía en los ficheros. En los siguiente puntos mencionó acciones más concretas:
+
+1 -> Correcciones ortográficas y de expresión
