@@ -90,7 +90,7 @@ Log sin errores:
 
 **Menú de taller:**
 
-![menu_talleres](capturas/talleres.png)
+![menu_talleres](capturas/formulario.png)
 
 Campos obligatorios:
 
@@ -98,15 +98,15 @@ Campos obligatorios:
 
 **Aviso si no se insertan:**
 
-![mensaje de error](capturas/alerta.)
+![mensaje de error](capturas/alerta.png)
 
 **3 reparaciones:**
 
 ![creacion_completada_tablas_talleres](capturas/creacion_tablas.png)
 
-**Forumulario REP-001:**
+**Formulario REP-001:**
 
-![formulario_rellenado](capturas/formulario.png)
+![formulario-rellenado-con-campos.png](capturas/formulario-rellenado.png)
 
 **Formulario rellenado:**
 
@@ -114,23 +114,40 @@ Campos obligatorios:
 
 ### EJERCICIO 4. BÚSQUEDA Y CICLO. captura de la lista filtrada por Pendientes, de la lista agrupada por Estado, de pgAdmin sin la tabla después de desinstalar y del módulo instalado otra vez. Commit Hito 4
 
+Filtrado por número de serie:
+
 ![busqueda_filtro_talleres](capturas/busqueda.png)
+
+**Filtrado por pendiente y agrupado por estado:**
 
 ![filtro/agrupacion](capturas/parametros.png)
 
 ![parametros2.png](capturas/parametros2.png)
 
+**Desinstalación del módulo:**
+
 ![desinstalar_modulo](capturas/desinstalar.png)
+
 
 ![mensaje_desinstalado](capturas/advertencia.png)
 
+Módulo desinstalado:
+
 ![confirmacion_desinstalación](capturas/confirmacion.png)
+
+**PgAdmin después de desinstalar (ya no aparece la tabla):**
 
 ![desaparición_tabla](capturas/eliminado.png)
 
+Ya no aparece en el menú desplegable:
+
 ![menu_desaparecido](capturas/menu.png)
 
+Se volvió a instalar. No hay contenido.
+
 ![elementos_borrados](capturas/limpieza.png)
+
+Creación de formulario de nuevo:
 
 ![creación_de_nuevo](capturas/creacion1.png)
 
