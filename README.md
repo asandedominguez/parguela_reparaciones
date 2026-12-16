@@ -3,10 +3,33 @@
 ## NOTA - No leí en su momento el mensaje que tenían que tener los commits, por eso hoy una serie de ellos con otro nombre. No comprendí bien si los commits tenían que ir sobre todo el proyecto o los elementos que haya modificado/añadido, a partir del ejercicio 2 me decante por hacerlos únicamente en los elementos que se hayan manejado, mientras que los otros se quedan los hitos anteriores (al readme no le añado ningún hito).
 
 
-
 ### EJERCICIO 1. ENTORNO Y ESQUELETO. captura del compose con el bind mount y de la salida de cat /etc/odoo/odoo.conf dentro del contenedor; del ls -l con los ficheros a tu nombre; y del módulo instalado en Aplicaciones con su ventana de información. Haz commit con el mensaje Hito 1
-  
 
+![nombre_contenedor](capturas/docker-ps.png)
+
+![comprobación_lectura](capturas/docker-exec.png)
+
+![comprobacion_addons](capturas/carpeta_montada.png)
+
+![creacion_BD](capturas/base-de-datos.png)
+
+![BD_creada](capturas/creacion.png)
+
+![Modo_desarrollador](capturas/desarrollador.png)
+
+![generación_scaffold_terminal](capturas/scaffold.png)
+
+![ectructura_extra-addons](capturas/estrcutura.png)
+
+![Permiso-lectura/escritura](capturas/permisos.png)
+
+![carpeta_usuario](capturas/carpeta.png)
+
+![comprobacion_permisos](capturas/comprobacion.png)
+
+![actualizar_aplicaciones](capturas/actualizar.png)
+
+![modulo_creado/actualizado.png](capturas/modulo.png)
 
 ### EJERCICIO 2. MODELO. captura de la tabla con sus columnas en pgAdmin y de la ficha del modelo en Ajustes → Técnico → Estructura de la base de datos → Modelos, donde se vean los campos. Commit Hito 2
 
