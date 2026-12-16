@@ -108,6 +108,10 @@ Campos obligatorios:
 
 ![formulario_rellenado](capturas/formulario.png)
 
+**Formulario rellenado:**
+
+![formulario-rellenado-con-campos.png](capturas/formulario-rellenado.png)
+
 ### EJERCICIO 4. BÚSQUEDA Y CICLO. captura de la lista filtrada por Pendientes, de la lista agrupada por Estado, de pgAdmin sin la tabla después de desinstalar y del módulo instalado otra vez. Commit Hito 4
 
 ![busqueda_filtro_talleres](capturas/busqueda.png)
